@@ -1,1 +1,1 @@
-### 更多信息，欢迎<kbd>[issue](https://github.com/smile-yan/LineWay/issues)</kbd>
+### 更多信息，欢迎留言。  <kbd>[issue](https://github.com/smile-yan/LineWay/issues)</kbd>
